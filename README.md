@@ -2,6 +2,10 @@
 
 An intelligent conversational AI assistant built with LangChain, Groq (Llama-3.3-70B), DuckDuckGo web search, and PDF document context analysis.
 
+![IRIS-AI Conversation & PDF Q&A](assets/iris-chat.webp)
+
+![IRIS-AI Welcome Screen](assets/iris-welcome.webp)
+
 ## Features
 - **Conversational AI**: Powered by Llama-3.3-70B via Groq for high-speed inference.
 - **Web Search**: Real-time information retrieval using DuckDuckGo.
